@@ -82,3 +82,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 Asiinguza Billy - asiinguzabilly@gmail.com
 Project Link: [https://github.com/yourusername/environmental-awareness-initiative](https://github.com/yourusername/environmental-awareness-initiative) 
+## Solution Design
+
+- Comprehensive product and technical design for a parent-focused school management platform: `docs/school-management-platform-design.md`.
